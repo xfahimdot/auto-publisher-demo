@@ -1,28 +1,34 @@
-# Privacy Policy for auto-publisher
+# Privacy Policy for Xcatdot
 
-**Last updated: October 19, 2026**
+**Last updated: December 2, 2026**
 
-## Overview
+## About this tool
 
-auto-publisher is a personal tool that uploads videos to the owner's own YouTube channel using the YouTube Data API v3. It is used only by its owner.
+Xcatdot is a personal-use automation project maintained by its owner. It is used by the owner to upload videos to the owner's own YouTube channel through the YouTube Data API v3. It is not offered as a service to other users.
 
-## Data We Access
+## Google data and permissions accessed
 
-The app requests permission to upload videos to the YouTube channel of the Google account that authorizes it (scope: `youtube.upload`). It does not read, collect, or store any personal information from other users.
+When the owner authorizes Xcatdot, the application requests the YouTube upload permission (`https://www.googleapis.com/auth/youtube.upload`). This permission is used to upload video files to the YouTube channel selected during authorization. Xcatdot does not request access to Gmail, contacts, Google Drive, or other Google account content.
 
-## How Data Is Used
-- The authorization (refresh token) is stored privately by the owner and is used only to upload the owner's videos.
-- No data is sold, shared, or disclosed to any third party.
-- No analytics, advertising, or tracking is used.
+## How information is used
 
-## YouTube API Services
+- The OAuth access token is used to authenticate an upload request to YouTube.
+- The owner stores the OAuth client credentials and refresh token as GitHub Actions secrets. The automation uses the refresh token to obtain access tokens when it runs.
+- Video files and the title, description, and other upload metadata supplied by the owner are transmitted to YouTube so the owner can publish the video.
+- Workflow logs may contain operational information returned by the upload process. The owner should not place access tokens, refresh tokens, or client secrets in logs.
 
-This app uses YouTube API Services. By using it, the owner agrees to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
+## Storage, sharing, and retention
 
-## Revoking Access
+Xcatdot does not maintain a separate user database. OAuth secrets are stored by the owner in GitHub Actions secrets, subject to GitHub's service and security practices. Video files and upload metadata are handled by GitHub Actions during the workflow and by YouTube when the owner uploads or publishes a video. Xcatdot does not sell Google user data or share it with third parties for advertising.
 
-Access can be revoked at any time at https://myaccount.google.com/permissions.
+## Revoking access and deleting credentials
 
-## Contact
+The owner can revoke Xcatdot's Google account access at [Google Account third-party connections](https://myaccount.google.com/permissions). The owner can also delete the related GitHub Actions secrets from the repository settings. Revoking access prevents the application from obtaining new authorization for uploads unless the owner authorizes it again.
 
-For questions, contact: fahim.islam20110907@gmail.com
+## Third-party services
+
+Xcatdot uses YouTube API Services. Use of YouTube is subject to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy). GitHub Actions is provided by GitHub and is subject to [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
+
+## Changes and contact
+
+This policy may be updated if the tool's data practices change. For questions, contact [fahim.islam20110907@gmail.com](mailto:fahim.islam20110907@gmail.com).

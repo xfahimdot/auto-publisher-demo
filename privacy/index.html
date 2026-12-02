@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Xcatdot, a personal YouTube upload automation tool.">
+  <title>Privacy Policy — Xcatdot</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, Segoe UI, sans-serif; }
+    body { margin: 0; background: #f5f7fb; color: #18202b; line-height: 1.65; }
+    main { max-width: 760px; margin: 7vh auto; padding: 32px 24px; background: #fff; border: 1px solid #e2e7ef; border-radius: 16px; }
+    a { color: #155eef; } h1 { line-height: 1.2; }
+    footer { margin-top: 32px; color: #596579; font-size: .92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="../">← Xcatdot home</a></p>
+    <h1>Privacy Policy for Xcatdot</h1>
+    <p><strong>Last updated: December 2, 2026</strong></p>
+    <h2>About this tool</h2>
+    <p>Xcatdot is a personal-use automation project maintained by its owner. It is used by the owner to upload videos to the owner's own YouTube channel through the YouTube Data API v3. It is not offered as a service to other users.</p>
+    <h2>Google data and permissions accessed</h2>
+    <p>When the owner authorizes Xcatdot, the application requests the YouTube upload permission (<code>https://www.googleapis.com/auth/youtube.upload</code>). This permission is used to upload video files to the YouTube channel selected during authorization. Xcatdot does not request access to Gmail, contacts, Google Drive, or other Google account content.</p>
+    <h2>How information is used</h2>
+    <ul>
+      <li>The OAuth access token is used to authenticate an upload request to YouTube.</li>
+      <li>The owner stores the OAuth client credentials and refresh token as GitHub Actions secrets. The automation uses the refresh token to obtain access tokens when it runs.</li>
+      <li>Video files and the title, description, and other upload metadata supplied by the owner are transmitted to YouTube so the owner can publish the video.</li>
+      <li>Workflow logs may contain operational information returned by the upload process. The owner should not place access tokens, refresh tokens, or client secrets in logs.</li>
+    </ul>
+    <h2>Storage, sharing, and retention</h2>
+    <p>Xcatdot does not maintain a separate user database. OAuth secrets are stored by the owner in GitHub Actions secrets, subject to GitHub's service and security practices. Video files and upload metadata are handled by GitHub Actions during the workflow and by YouTube when the owner uploads or publishes a video. Xcatdot does not sell Google user data or share it with third parties for advertising.</p>
+    <h2>Revoking access and deleting credentials</h2>
+    <p>The owner can revoke Xcatdot's Google account access at <a href="https://myaccount.google.com/permissions">Google Account third-party connections</a>. The owner can also delete the related GitHub Actions secrets from the repository settings. Revoking access prevents the application from obtaining new authorization for uploads unless the owner authorizes it again.</p>
+    <h2>Third-party services</h2>
+    <p>Xcatdot uses YouTube API Services. Use of YouTube is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. GitHub Actions is provided by GitHub and is subject to <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub's Privacy Statement</a>.</p>
+    <h2>Changes and contact</h2>
+    <p>This policy may be updated if the tool's data practices change. For questions, contact <a href="mailto:fahim.islam20110907@gmail.com">fahim.islam20110907@gmail.com</a>.</p>
+    <footer><a href="../">Xcatdot home</a></footer>
+  </main>
+</body>
+</html>
